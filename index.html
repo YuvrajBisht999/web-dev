@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFlow</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            DevFlow
+        </div>
+
+
+
+    </header>
+
+    <!-- Main Content Area -->
+    <div class="main-content">
+
+
+
+    <!-- Homepage -->
+    <main id="homePage">
+
+        <div class="card-container">
+
+            <div class="category-card" data-category="html">
+                <h2>HTML</h2>
+                <p>Structure your webpages</p>
+            </div>
+
+            <div class="category-card" data-category="css">
+                <h2>CSS</h2>
+                <p>Style beautiful websites</p>
+            </div>
+
+            <div class="category-card" data-category="javascript">
+                <h2>JavaScript</h2>
+                <p>Add website interactivity</p>
+            </div>
+
+            <div class="category-card" data-category="php">
+                <h2>PHP</h2>
+                <p>Build backend systems</p>
+            </div>
+
+
+
+        </div>
+
+    </main>
+
+    <!-- Question Section -->
+    <section id="questionSection" class="hidden">
+
+        <div class="top-section">
+
+            <button id="backBtn" class="back-btn">
+                ← Back
+            </button>
+
+            <h2 id="sectionTitle"></h2>
+
+        </div>
+
+        <div id="questionList" class="question-list"></div>
+
+    </section>
+
+    <!-- Detail Section -->
+    <section id="detailSection" class="hidden">
+
+        <div class="top-section">
+
+            <button id="detailBackBtn" class="back-btn">
+                ← Back
+            </button>
+
+            <h2 id="detailTitle"></h2>
+
+        </div>
+
+        <div class="detail-card">
+
+            <!-- Explanation -->
+            <div class="detail-block">
+
+                <h3>Explanation</h3>
+
+                <p id="detailExplanation"></p>
+
+            </div>
+
+            <!-- Code -->
+            <div class="detail-block">
+
+                <div class="code-header">
+
+                    <h3>Code</h3>
+
+                    <button id="copyBtn" class="copy-btn">
+                        Copy Code
+                    </button>
+
+                </div>
+
+                <pre class="code-box">
+<code id="detailCode"></code>
+                </pre>
+
+            </div>
+
+            <!-- Output -->
+            <div class="detail-block">
+
+                <h3>Output</h3>
+
+                <div id="outputContainer" class="output-box"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    </div> <!-- End Main Content Area -->
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
